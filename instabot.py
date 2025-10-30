@@ -10,7 +10,7 @@ TOKEN = "8483304653:AAFWZrh_nkusx5_yfwPpb0av9MiP4DL4L_A"
 
 # INSTAGRAM GİRİŞ BİLGİLERİ (Kısıtlamaları aşmak için)
 INSTA_USERNAME = "zaq32025" 
-INSTA_PASSWORD = "azxcvh" 
+INSTA_PASSWORD = "klausxpp" 
 
 # Instaloader nesnesi oluşturun
 L = instaloader.Instaloader()
